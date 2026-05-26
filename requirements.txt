@@ -1,0 +1,8 @@
+# requirements.txt
+# Core dependencies for all projects
+
+# No external dependencies needed - all use Python standard library
+# Python 3.8+ required
+
+# Optional: For testing
+pytest>=7.0.0
